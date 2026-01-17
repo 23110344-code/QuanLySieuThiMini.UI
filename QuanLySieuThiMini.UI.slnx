@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="QuanLySieuThiMini.BLL/QuanLySieuThiMini.BLL.csproj" Id="c5ae858f-c197-4c43-ab02-a6b8a6f77a72" />
+  <Project Path="QuanLySieuThiMini.DAL/QuanLySieuThiMini.DAL.csproj" Id="fdaf2f91-d91e-4382-9272-3509970562d5" />
+  <Project Path="QuanLySieuThiMini.Entity/QuanLySieuThiMini.Entity.csproj" Id="f039f888-fe94-477f-8979-6b3769a83507" />
+  <Project Path="QuanLySieuThiMini.UI/QuanLySieuThiMini.UI.csproj" Id="7fb51b3f-da60-4dc1-a7d7-e050027bef9a" />
+</Solution>
